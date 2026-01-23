@@ -27,7 +27,8 @@
         "reloadOnReconnect": true,
         "preferences": {
           "toolbar.showToolbar": true,
-          "security.workspace.trust.enabled": false
+          "security.workspace.trust.enabled": false,
+          "workbench.startupEditor": "readme"
         },
         "electron": {
           "showWindowEarly": false,
@@ -89,7 +90,6 @@
     "@theia/external-terminal": "1.67.0",
     "@theia/file-search": "1.67.0",
     "@theia/filesystem": "1.67.0",
-    "@theia/getting-started": "1.67.0",
     "@theia/keymaps": "1.67.0",
     "@theia/markers": "1.67.0",
     "@theia/memory-inspector": "1.67.0",

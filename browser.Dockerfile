@@ -50,6 +50,8 @@ WORKDIR /home/theia
 
 # Copy application from builder-stage
 COPY --from=build-stage --chown=theia:theia /home/theia /home/theia
+# RUN echo '# Welcome to Theia IDE\n\nThis is a sample project to demonstrate the capabilities of the Theia IDE.\n\n## Getting Started\n\n- Open the terminal to run commands.\n- Explore the file explorer to see your project files.\n- Install extensions to enhance your development experience.\n\nHappy Coding!' > /home/project/README.md && \
+#     chown theia:theia /home/project/README.md
 
 EXPOSE 3000
 
